@@ -10,3 +10,7 @@ Welcome to the lo-p wiki!
 
 1. Start the mkdocs server from directory with mkdocs.yml: **`mkdocs serve`**
 1. Point your browser to **[localhost:8000](localhost:8000)**
+
+# Releases
+
+https://github.com/flywire/lo-p/releases
