@@ -14,3 +14,12 @@ Welcome to the lo-p wiki!
 # Releases
 
 https://github.com/flywire/lo-p/releases
+
+# Publishing site with [MkDocs](https://squidfunk.github.io/mkdocs-material/publishing-your-site/#with-mkdocs)
+
+Deploy project documentation manually, you just invoke
+the following command from the directory containing the `mkdocs.yml` file:
+
+```
+mkdocs gh-deploy --force
+```
